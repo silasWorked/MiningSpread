@@ -1,0 +1,47 @@
+# MiningSpread Configuration
+# -------------------------
+
+# Enchantment appearance chance in the Enchantment Table (0.0 - 1.0)
+enchant-chance: 0.5
+
+# Minimum level in the Enchantment Table required for the enchantment to appear
+min-enchant-level: 20
+
+# Maximum number of blocks that can be broken at once (total)
+max-blocks-limit: 15
+
+# Whether to consume tool durability for each additional block broken
+consume-durability: true
+
+# Whether to require the player to NOT be sneaking to use the ability
+require-no-sneak: true
+
+# List of materials or keywords that are considered minable resources
+# Matches if the material name contains the string
+minable-resources:
+  - ORE
+  - LOG
+  - WOOD
+  - STONE
+  - DEEPSLATE
+  - NETHERRACK
+  - END_STONE
+  - CLAY
+  - GRAVEL
+  - OBSIDIAN
+
+# Messages used in the plugin
+messages:
+  prefix: "<gold>[MiningSpread] </gold>"
+  no-permission: "<red>You don't have permission to use this command!</red>"
+  reload: "<green>Configuration reloaded!</green>"
+  player-only: "<red>This command can only be used by a player!</red>"
+  player-not-found: "<red>Player not found!</red>"
+  invalid-level: "<red>Invalid enchantment level!</red>"
+  give-success: "<green>Gave Mining Spread <level> book to <player></green>"
+  set-success: "<green>Set Mining Spread level to <level> for the item in hand</green>"
+  hold-item: "<red>You must be holding an item!</red>"
+  help-header: "<gold>--- Mining Spread Admin Help ---</gold>"
+  help-give: "<yellow>/ms give <player> <level> - Give an enchanted book</yellow>"
+  help-set: "<yellow>/ms set <level> - Set enchantment level for item in hand</yellow>"
+  help-reload: "<yellow>/ms reload - Reload configuration</yellow>"

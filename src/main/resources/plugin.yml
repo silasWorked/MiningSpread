@@ -1,0 +1,9 @@
+name: MiningSpread
+version: '${version}'
+main: org.lonestill.miningSpread.MiningSpread
+api-version: '1.18'
+commands:
+  miningspread:
+    aliases: [ms]
+    description: Main command for MiningSpread
+    permission: miningspread.admin
